@@ -1,4 +1,4 @@
 # Changelog
 
-## Sprint 180
-- docs: maintenance and dependency updates (2026-12-11 13:45)
+## Sprint 181
+- docs: maintenance and dependency updates (2026-12-14 07:28)
